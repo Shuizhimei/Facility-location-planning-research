@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Gurobi license and runtime files
+gurobi.lic
+gurobi_nodefiles/
+*.log
+
+# Checkpoints and results
+*.db
+*.db-wal
+*.db-shm
+*.pkl
+results/
